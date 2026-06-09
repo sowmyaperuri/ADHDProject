@@ -1,0 +1,11 @@
+ADHDDataset/
+Models/
+videos/
+
+__pycache__/
+*.pyc
+
+*.h5
+*.pt
+*.pth
+*.caffemodel
